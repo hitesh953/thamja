@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Thamja</string>
+
+    <!-- Accessibility service strings (shown in system settings). -->
+    <string name="accessibility_service_label">Thamja App Monitor</string>
+    <string name="accessibility_service_summary">Detects when restricted apps open</string>
+    <string name="accessibility_service_description">
+        Thamja uses this service to know which app you just opened so it can show
+        the block screen during your focus window. It does not read screen content
+        or send any data off your device.
+    </string>
+
+    <!-- Notification channel for the overlay foreground service. -->
+    <string name="overlay_channel_name">Block screen</string>
+    <string name="overlay_channel_description">Shown while the block screen is active</string>
+    <string name="overlay_notification_title">Take a break</string>
+    <string name="overlay_notification_text">Thamja is showing the block screen</string>
+
+    <!-- Deep Work mode notifications. -->
+    <string name="deep_work_channel_name">Deep Work overlay</string>
+    <string name="deep_work_channel_description">Shown during the 5-minute focus ritual</string>
+    <string name="deep_work_notification_title">Focus time</string>
+    <string name="deep_work_notification_text">Your focus ritual is running</string>
+
+    <!-- Break reminder notifications. -->
+    <string name="break_channel_name">Break reminder</string>
+    <string name="break_channel_description">Reminds you to take a short break</string>
+    <string name="break_reminder_notification_title">Time for a break</string>
+    <string name="break_reminder_notification_text">You\'ve been in deep work for a while</string>
+
+    <!-- Bedtime Mode notifications. -->
+    <string name="bedtime_channel_name">Bedtime Mode</string>
+    <string name="bedtime_channel_description">Peaceful overlay for late-night app blocking</string>
+    <string name="bedtime_notification_title">Your mind deserves rest</string>
+    <string name="bedtime_notification_text">Bedtime Mode is active</string>
+</resources>
